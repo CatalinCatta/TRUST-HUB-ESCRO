@@ -1,8 +1,31 @@
-# OS files
+# Build folders
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# EF Core Migrations designer files
+Migrations/*Designer.cs
+Migrations/*Snapshot.cs
+
+# OS
 .DS_Store
 Thumbs.db
 
-# Global env
-*.env
+# Node / React
+node_modules/
+dist/
+build/
+
+# Environment files
 .env
 .env.local
+.env.*.local
